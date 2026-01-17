@@ -1,0 +1,41 @@
+.sponsors-section {
+    padding: 4rem 0;
+    background-color: var(--color-background);
+    border-bottom: 1px solid var(--color-border);
+    overflow: hidden;
+}
+
+.center {
+    text-align: center;
+    color: var(--color-text-muted);
+    margin-bottom: 2rem;
+    letter-spacing: 2px;
+}
+
+.marquee {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+.track {
+    display: flex;
+    gap: 4rem;
+    width: max-content;
+}
+
+.sponsor-logo {
+    font-family: var(--font-family-display);
+    font-size: 2rem;
+    font-weight: 700;
+    color: #444;
+    text-transform: uppercase;
+    white-space: nowrap;
+    transition: color 0.3s;
+    cursor: default;
+}
+
+.sponsor-logo:hover {
+    color: var(--color-primary);
+}

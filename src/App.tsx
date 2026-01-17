@@ -12,7 +12,7 @@ function App() {
   const [loading, setLoading] = useState(true);
 
   return (
-    <Router>
+    <Router basename="/racingPortfolio/">
       <CustomCursor />
       {loading ? (
         <Loader onFinish={() => setLoading(false)} />
